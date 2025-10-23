@@ -11,7 +11,6 @@ The system includes:
 - ⏱️ **Timer Functionality** – Track solving time for both user and algorithm  
 - 🎨 **Graphical UI** – Real-time tile movement and visual feedback  
 - ⚙️ **Custom Initial States** – Random or user-defined puzzle configurations  
-- 🌐 **Persian Language Support** – Localized interface for Farsi users
 
 ---
 
